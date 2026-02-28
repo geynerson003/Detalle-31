@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Nuestra Historia | Rosa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="rosa-manual">
+    <div class="heart-layer" aria-hidden="true"></div>
+    <main class="scene">
+        <section class="content-card hero">
+            <h1>Una rosa para ti</h1>
+            <p>Tu presencia hace que todo lo simple se vuelva extraordinario.</p>
+            <div id="rose-canvas" class="rose-view" aria-label="Modelo 3D de rosa"></div>
+            <p class="status-text" id="rose-status"></p>
+            <div class="actions">
+                <a class="btn btn-gold pulse" data-next href="carta.html">Continuar</a>
+            </div>
+        </section>
+    </main>
+
+    <script async src="https://ga.jspm.io/npm:es-module-shims@1.6.3/dist/es-module-shims.js"
+        crossorigin="anonymous"></script>
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.150.1/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.150.1/examples/jsm/"
+    }
+  }
+  </script>
+    <script type="module" src="script.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

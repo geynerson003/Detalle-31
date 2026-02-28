@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nuestra Historia | Juego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="juego">
+  <div class="heart-layer" aria-hidden="true"></div>
+  <main class="scene">
+    <section class="content-card">
+      <h1 style="text-align:center;">Atrapa los corazones</h1>
+      <p style="text-align:center;">Meta: 30 corazones para desbloquear una sorpresa.</p>
+      <div class="game-info">
+        <p style="margin:0;">Puntaje: <strong id="score">0</strong></p>
+        <button id="start-game" class="btn btn-primary pulse" type="button">Iniciar juego</button>
+      </div>
+      <div id="game-area" class="game-area" aria-label="Área del juego"></div>
+      <div id="game-win" class="hidden" style="text-align:center;margin-top:16px;">
+        <h3>Ganaste, amor</h3>
+        <p>Perdon por no ser lo mejor de tu vida, pero prometo ser lo mejor para tu vida. Te amo.
+          Siempre encontrarás mi corazón en cada etapa de tu vida.
+          Feliz 2 meses, mi Princesa.
+        </p>
+        <a class="btn btn-gold" data-next href="final.html">Continuar</a>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
